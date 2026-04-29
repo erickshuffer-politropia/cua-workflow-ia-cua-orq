@@ -1,0 +1,20 @@
+{
+  "name": "cua-orq",
+  "version": "1.0.0",
+  "description": "CUA Orchestrator with XState FSM",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "pg": "^8.13.0",
+    "pino": "^10.3.1",
+    "uuid": "^10.0.0",
+    "xstate": "^5.18.0"
+  }
+}
